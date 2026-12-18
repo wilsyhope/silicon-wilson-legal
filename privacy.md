@@ -45,7 +45,7 @@ The apps offer actions and tools that Atlassian **Rovo** agents (and other agent
 
 ## Logs
 
-Forge gives app developers technical logs. Ours contain work item keys, attachment identifiers, file names and sizes, timings and error messages. They do not contain file contents, names of people or account ids. We use them only to find and fix faults.
+Forge gives app developers technical logs. Ours contain work item keys, attachment identifiers, file names and sizes, timings and error messages. They do not contain file contents, names of people or account ids. We use them only to find and fix faults. An administrator of your site can turn off our access to the logs, or view and download them, from admin.atlassian.com.
 
 ## Where the data lives and for how long
 
